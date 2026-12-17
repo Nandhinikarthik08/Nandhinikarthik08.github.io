@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillSync AI - Learning Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- =====================================
+     SKILLSYNC AI LEARNING DASHBOARD
+===================================== -->
+
+<section class="learning-dashboard">
+
+    <!-- TOP DASHBOARD HEADER -->
+
+    <div class="dash-header">
+
+        <div class="dash-logo">
+            <span class="dash-logo-icon">✦</span>
+            SkillSync AI
+        </div>
+
+        <div class="dash-search">
+            <span>⌕</span>
+            <input type="search"
+                   placeholder="Search for courses, topics, instructors...">
+            <button>Search</button>
+        </div>
+
+        <div class="dash-user">
+            <div class="notification">♧</div>
+            <div class="user-avatar">S</div>
+        </div>
+
+    </div>
+
+
+    <!-- DASHBOARD CONTENT -->
+
+    <div class="dash-layout">
+
+        <!-- LEFT SIDEBAR -->
+
+        <aside class="dash-sidebar">
+
+            <div class="side-menu">
+
+                <a href="#dashboard" class="side-link selected">
+                    <span>▦</span> Dashboard
+                </a>
+
+                <a href="#courses" class="side-link">
+                    <span>♧</span> My Courses
+                </a>
+
+                <a href="#courses" class="side-link">
+                    <span>▤</span> Schedule
+                </a>
+
+                <a href="#features" class="side-link">
+                    <span>☆</span> Achievements
+                </a>
+
+                <p class="side-heading">ANALYTICS</p>
+
+                <a href="#dashboard" class="side-link">
+                    <span>◉</span> My Progress
+                </a>
+
+                <a href="#contact" class="side-link">
+                    <span>♧</span> Messages
+                </a>
+
+                <a href="#features" class="side-link">
+                    <span>▥</span> Analytics
+                </a>
+
+            </div>
+
+
+            <div class="side-bottom">
+
+                <p class="side-heading">SETTINGS</p>
+
+                <a href="#contact" class="side-link">
+                    <span>⚙</span> Settings
+                </a>
+
+                <a href="#home" class="side-link">
+                    <span>↪</span> Logout
+                </a>
+
+                <div class="upgrade-box">
+                    <strong>Upgrade to Pro</strong>
+                    <p>Get unlimited access to all courses.</p>
+                    <a href="#courses">Upgrade Now →</a>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN DASHBOARD AREA -->
+
+        <main class="dash-main" id="dashboard">
+
+            <!-- WELCOME -->
+
+            <div class="dash-welcome">
+
+                <div>
+                    <h3>Welcome Back, Learner!</h3>
+                    <p>Your current progress and activity</p>
+                </div>
+
+                <a href="#courses" class="new-course-btn">
+                    + New Course
+                </a>
+
+            </div>
+
+
+            <!-- STATISTICS CARDS -->
+
+            <div class="dash-stat-grid">
+
+                <div class="dash-stat-card">
+
+                    <div class="stat-top">
+                        <span>Learning Hours</span>
+                        <div class="stat-icon clock">◷</div>
+                    </div>
+
+                    <h2>42.5</h2>
+
+                    <p class="positive">↗ 12.3% <span>vs last week</span></p>
+
+                </div>
+
+
+                <div class="dash-stat-card">
+
+                    <div class="stat-top">
+                        <span>Completed Courses</span>
+                        <div class="stat-icon completed">▤</div>
+                    </div>
+
+                    <h2>10</h2>
+
+                    <p class="positive">↗ 2 <span>this month</span></p>
+
+                </div>
+
+
+                <div class="dash-stat-card">
+
+                    <div class="stat-top">
+                        <span>Skill Points</span>
+                        <div class="stat-icon points">☆</div>
+                    </div>
+
+                    <h2>1,250</h2>
+
+                    <p class="positive">↗ 250 <span>this week</span></p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTINUE LEARNING -->
+
+            <section class="continue-section">
+
+                <div class="dash-section-title">
+                    <h3>Continue Learning (3)</h3>
+                    <a href="#courses">View All →</a>
+                </div>
+
+
+                <div class="learning-cards">
+
+                    <!-- COURSE 1 -->
+
+                    <article class="learning-card">
+
+                        <div class="learning-thumbnail thumbnail-one">
+
+                            <img src="images/web.jpg"
+                                 alt="Web development course">
+
+                            <span class="play-button">▶</span>
+
+                            <span class="video-time">10:24</span>
+
+                        </div>
+
+                        <div class="learning-info">
+
+                            <small>A course by John Doe</small>
+
+                            <h4>Complete Web Development Course</h4>
+
+                            <div class="video-progress">
+                                <span style="width:65%"></span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- COURSE 2 -->
+
+                    <article class="learning-card">
+
+                        <div class="learning-thumbnail thumbnail-two">
+
+                            <img src="images/learning.jpg"
+                                 alt="Design learning course">
+
+                            <span class="play-button">▶</span>
+
+                            <span class="video-time">10:24</span>
+
+                        </div>
+
+                        <div class="learning-info">
+
+                            <small>A course by Framer University</small>
+
+                            <h4>Creative Design & User Experience</h4>
+
+                            <div class="video-progress">
+                                <span style="width:45%"></span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- COURSE 3 -->
+
+                    <article class="learning-card">
+
+                        <div class="learning-thumbnail thumbnail-three">
+
+                            <img src="images/ai.jpg"
+                                 alt="Artificial intelligence course">
+
+                            <span class="play-button">▶</span>
+
+                            <span class="video-time">18:45</span>
+
+                        </div>
+
+                        <div class="learning-info">
+
+                            <small>A course by DeepLearning AI</small>
+
+                            <h4>Artificial Intelligence Fundamentals</h4>
+
+                            <div class="video-progress">
+                                <span style="width:80%"></span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- LEARNING PROGRESS CHART -->
+
+            <section class="chart-card">
+
+                <div class="chart-heading">
+
+                    <h3>Learning Progress</h3>
+
+                    <select aria-label="Select chart period">
+                        <option>Last 7 days</option>
+                        <option>Last 30 days</option>
+                        <option>Last 6 months</option>
+                    </select>
+
+                </div>
+
+
+                <div class="chart-container">
+
+                    <div class="chart-y-labels">
+                        <span>4hr</span>
+                        <span>3.5hr</span>
+                        <span>3hr</span>
+                        <span>2.5hr</span>
+                        <span>2hr</span>
+                        <span>1.5hr</span>
+                        <span>1hr</span>
+                        <span>0hr</span>
+                    </div>
+
+
+                    <div class="chart-graph">
+
+                        <svg viewBox="0 0 600 220"
+                             preserveAspectRatio="none"
+                             role="img"
+                             aria-label="Learning hours trend over seven days">
+
+                            <defs>
+                                <linearGradient id="chartFill"
+                                    x1="0" y1="0" x2="0" y2="1">
+
+                                    <stop offset="0%"
+                                          stop-color="#3157c8"
+                                          stop-opacity=".20"/>
+
+                                    <stop offset="100%"
+                                          stop-color="#3157c8"
+                                          stop-opacity="0"/>
+
+                                </linearGradient>
+                            </defs>
+
+
+                            <!-- GRID LINES -->
+
+                            <g class="chart-grid-lines">
+                                <line x1="0" y1="10" x2="600" y2="10"/>
+                                <line x1="0" y1="38" x2="600" y2="38"/>
+                                <line x1="0" y1="66" x2="600" y2="66"/>
+                                <line x1="0" y1="94" x2="600" y2="94"/>
+                                <line x1="0" y1="122" x2="600" y2="122"/>
+                                <line x1="0" y1="150" x2="600" y2="150"/>
+                                <line x1="0" y1="178" x2="600" y2="178"/>
+                                <line x1="0" y1="206" x2="600" y2="206"/>
+                            </g>
+
+
+                            <!-- CHART AREA -->
+
+                            <path
+                                d="M 0 145
+                                   C 55 125, 75 110, 100 100
+                                   S 175 52, 200 62
+                                   S 275 95, 300 85
+                                   S 375 80, 400 70
+                                   S 475 30, 500 65
+                                   S 575 150, 600 165
+                                   L 600 206 L 0 206 Z"
+                                fill="url(#chartFill)"/>
+
+
+                            <!-- CHART LINE -->
+
+                            <path
+                                d="M 0 145
+                                   C 55 125, 75 110, 100 100
+                                   S 175 52, 200 62
+                                   S 275 95, 300 85
+                                   S 375 80, 400 70
+                                   S 475 30, 500 65
+                                   S 575 150, 600 165"
+                                fill="none"
+                                stroke="#3157c8"
+                                stroke-width="2.5"
+                                vector-effect="non-scaling-stroke"/>
+
+
+                            <!-- DATA POINTS -->
+
+                            <g class="chart-points">
+                                <circle cx="0" cy="145" r="4"/>
+                                <circle cx="100" cy="100" r="4"/>
+                                <circle cx="200" cy="62" r="4"/>
+                                <circle cx="300" cy="85" r="4"/>
+                                <circle cx="400" cy="70" r="4"/>
+                                <circle cx="500" cy="65" r="4"/>
+                                <circle cx="600" cy="165" r="4"/>
+                            </g>
+
+                        </svg>
+
+
+                        <div class="chart-x-labels">
+                            <span>Mon</span>
+                            <span>Tue</span>
+                            <span>Wed</span>
+                            <span>Thu</span>
+                            <span>Fri</span>
+                            <span>Sat</span>
+                            <span>Sun</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- RIGHT SIDEBAR -->
+
+        <aside class="dash-right">
+
+
+            <!-- CURRENT COURSE -->
+
+            <div class="right-card current-course">
+
+                <h3>Current Course</h3>
+
+                <div class="current-course-box">
+
+                    <span>FIGMA DESIGN SYSTEM</span>
+
+                    <h4>Figma Design System</h4>
+
+                    <div class="current-progress-info">
+                        <span>Progress</span>
+                        <strong>65%</strong>
+                    </div>
+
+                    <div class="current-progress">
+                        <span></span>
+                    </div>
+
+                    <small>◷ 2.5 hours remaining</small>
+
+                    <a href="#courses">Continue Learning</a>
+
+                </div>
+
+
+                <h3 class="next-heading">Next Up</h3>
+
+                <div class="next-lesson">
+                    <span class="next-play">▶</span>
+                    <div>
+                        <strong>How design better components</strong>
+                        <small>Lesson 5 · 40 min</small>
+                    </div>
+                </div>
+
+                <div class="next-lesson">
+                    <span class="next-play">▶</span>
+                    <div>
+                        <strong>Introduction to prototypes</strong>
+                        <small>Lesson 6 · 30 min</small>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- RECOMMENDED COURSES -->
+
+            <div class="right-card recommended">
+
+                <h3>Recommended Courses</h3>
+
+                <div class="recommend-item">
+                    <div class="recommend-icon figma">✿</div>
+                    <div>
+                        <strong>Figma for Beginners</strong>
+                        <small>Beginner · 10 hours</small>
+                    </div>
+                </div>
+
+
+                <div class="recommend-item">
+                    <div class="recommend-icon webflow">W</div>
+                    <div>
+                        <strong>Web Development</strong>
+                        <small>Intermediate · 8 hours</small>
+                    </div>
+                </div>
+
+
+                <div class="recommend-item">
+                    <div class="recommend-icon design">✧</div>
+                    <div>
+                        <strong>Prototype Design</strong>
+                        <small>Advanced · 23 hours</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</section>
+
+<!-- END SKILLSYNC AI DASHBOARD -->
+ </body>
+</html>
+
+/* =========================================
+   SKILLSYNC AI – COMPLETE LEARNING DASHBOARD
+========================================= */
+
+.learning-dashboard {
+    position: relative;
+    z-index: 3;
+
+    width: 100%;
+    max-width: 1250px;
+
+    margin: 45px auto -125px;
+
+    background: #f7f8fa;
+    border: 1px solid #e9ebf1;
+    border-radius: 17px;
+
+    overflow: hidden;
+
+    box-shadow: 0 20px 55px rgba(30, 40, 80, 0.13);
+
+    text-align: left;
+}
+
+
+/* =========================================
+   1. DASHBOARD HEADER
+========================================= */
+
+.dash-header {
+    min-height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 12px 22px;
+
+    background: white;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.dash-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+
+    white-space: nowrap;
+    color: #171b38;
+}
+
+.dash-logo-icon {
+    display: grid;
+    place-items: center;
+
+    width: 29px;
+    height: 29px;
+
+    color: white;
+    background: #3157c8;
+
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+.dash-search {
+    display: flex;
+    align-items: center;
+
+    flex: 1;
+    max-width: 580px;
+
+    border: 1px solid #e2e5ec;
+    border-radius: 8px;
+
+    background: #fff;
+    padding: 4px 7px;
+
+    gap: 8px;
+}
+
+.dash-search > span {
+    font-size: 21px;
+    color: #8990a0;
+}
+
+.dash-search input {
+    flex: 1;
+    min-width: 0;
+
+    border: none;
+    outline: none;
+
+    padding: 8px 3px;
+
+    font-size: 11px;
+    color: #333;
+}
+
+.dash-search input::placeholder {
+    color: #a2a5af;
+}
+
+.dash-search button {
+    background: #f0f2f7;
+    border: none;
+
+    padding: 8px 17px;
+    border-radius: 5px;
+
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.dash-user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.notification {
+    display: grid;
+    place-items: center;
+
+    height: 30px;
+    width: 30px;
+
+    background: #edf2ff;
+    color: #3157c8;
+
+    border-radius: 50%;
+}
+
+.user-avatar {
+    display: grid;
+    place-items: center;
+
+    height: 37px;
+    width: 37px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(135deg, #3157c8, #8753ad);
+    color: white;
+
+    font-size: 15px;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   2. DASHBOARD THREE-COLUMN LAYOUT
+========================================= */
+
+.dash-layout {
+    display: grid;
+
+    grid-template-columns:
+        180px
+        minmax(0, 1fr)
+        205px;
+
+    background: #fff;
+
+    min-height: 560px;
+}
+
+
+/* =========================================
+   3. LEFT SIDEBAR
+========================================= */
+
+.dash-sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 20px 12px;
+
+    background: #fff;
+    border-right: 1px solid #edf0f5;
+}
+
+.side-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.side-link {
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    padding: 10px 9px;
+
+    border-radius: 7px;
+
+    color: #50576b;
+    font-size: 11px;
+    font-weight: 500;
+
+    transition: 0.25s;
+}
+
+.side-link > span {
+    width: 17px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.side-link:hover,
+.side-link.selected {
+    background: #edf1ff;
+    color: #3157c8;
+}
+
+.side-heading {
+    font-size: 9px;
+    letter-spacing: 1px;
+
+    color: #9a9dac;
+
+    margin: 18px 8px 9px;
+}
+
+.upgrade-box {
+    background: #f0f2ff;
+    border-radius: 9px;
+
+    padding: 12px 10px;
+
+    margin-top: 22px;
+}
+
+.upgrade-box strong {
+    display: block;
+    font-size: 11px;
+}
+
+.upgrade-box p {
+    color: #737a91;
+    font-size: 9px;
+    margin: 5px 0 10px;
+}
+
+.upgrade-box a {
+    display: block;
+
+    text-align: center;
+
+    background: #3157c8;
+    color: white;
+
+    border-radius: 5px;
+    padding: 7px 5px;
+
+    font-size: 9px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   4. MAIN DASHBOARD
+========================================= */
+
+.dash-main {
+    min-width: 0;
+    padding: 19px 17px;
+    background: #fff;
+}
+
+.dash-welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.dash-welcome h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.dash-welcome p {
+    font-size: 10px;
+    color: #858a9a;
+}
+
+.new-course-btn {
+    background: #3157c8;
+    color: white;
+
+    border-radius: 6px;
+    padding: 9px 12px;
+
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   5. STATISTICS CARDS
+========================================= */
+
+.dash-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.dash-stat-card {
+    min-width: 0;
+
+    padding: 12px 11px;
+
+    border: 1px solid #e9ebf0;
+    border-radius: 8px;
+
+    background: white;
+    transition: 0.25s;
+}
+
+.dash-stat-card:hover {
+    border-color: #c8d4ff;
+    box-shadow: 0 5px 15px rgba(40,70,140,.06);
+}
+
+.stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.stat-top > span {
+    color: #60677a;
+    font-size: 9px;
+}
+
+.stat-icon {
+    width: 27px;
+    height: 27px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+    font-size: 17px;
+}
+
+.clock {
+    background: #eaf0ff;
+    color: #3157c8;
+}
+
+.completed {
+    background: #e6f7ed;
+    color: #269d67;
+}
+
+.points {
+    background: #fff2e5;
+    color: #d98b3b;
+}
+
+.dash-stat-card h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 21px;
+    margin-top: 4px;
+}
+
+.positive {
+    font-size: 9px;
+    color: #209c66;
+    margin-top: 4px;
+}
+
+.positive span {
+    color: #717789;
+}
+
+
+/* =========================================
+   6. CONTINUE LEARNING CARDS
+========================================= */
+
+.continue-section {
+    margin-top: 24px;
+}
+
+.dash-section-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.dash-section-title h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 13px;
+}
+
+.dash-section-title a {
+    color: #3157c8;
+    font-size: 10px;
+}
+
+.learning-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.learning-card {
+    min-width: 0;
+
+    border: 1px solid #e8eaf0;
+    border-radius: 8px;
+
+    overflow: hidden;
+    background: white;
+
+    transition: 0.3s;
+}
+
+.learning-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 20px rgba(30,40,80,.10);
+}
+
+.learning-thumbnail {
+    position: relative;
+    height: 115px;
+    overflow: hidden;
+    background: #e8eaff;
+}
+
+.learning-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    display: grid;
+    place-items: center;
+
+    width: 34px;
+    height: 34px;
+
+    background: rgba(255,255,255,.92);
+    color: #3157c8;
+
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+.video-time {
+    position: absolute;
+    bottom: 7px;
+    right: 7px;
+
+    background: rgba(15,20,40,.75);
+    color: white;
+
+    font-size: 9px;
+    padding: 3px 5px;
+    border-radius: 3px;
+}
+
+.learning-info {
+    padding: 10px;
+}
+
+.learning-info small {
+    font-size: 8px;
+    color: #8b8e9c;
+}
+
+.learning-info h4 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 10px;
+    line-height: 1.4;
+
+    min-height: 29px;
+    margin-top: 4px;
+}
+
+.video-progress {
+    height: 4px;
+    background: #e9edf7;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.video-progress span {
+    display: block;
+    height: 100%;
+    background: #3157c8;
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   7. LEARNING PROGRESS CHART
+========================================= */
+
+.chart-card {
+    margin-top: 20px;
+
+    padding: 15px 12px;
+
+    border: 1px solid #e8eaf0;
+    border-radius: 9px;
+
+    background: white;
+}
+
+.chart-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.chart-heading h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 12px;
+}
+
+.chart-heading select {
+    padding: 6px 9px;
+
+    border: 1px solid #e0e2e9;
+    border-radius: 6px;
+
+    background: white;
+    font-size: 9px;
+    color: #52576b;
+}
+
+.chart-container {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 5px;
+}
+
+.chart-y-labels {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    height: 175px;
+
+    color: #9195a3;
+    font-size: 8px;
+}
+
+.chart-graph {
+    min-width: 0;
+}
+
+.chart-graph svg {
+    width: 100%;
+    height: 175px;
+    overflow: visible;
+}
+
+.chart-grid-lines line {
+    stroke: #e9ebf1;
+    stroke-width: 1;
+    stroke-dasharray: 3 4;
+}
+
+.chart-points circle {
+    fill: #3157c8;
+    stroke: white;
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+}
+
+.chart-x-labels {
+    display: flex;
+    justify-content: space-between;
+
+    color: #9094a1;
+    font-size: 9px;
+    margin-top: 7px;
+}
+
+
+/* =========================================
+   8. RIGHT SIDEBAR
+========================================= */
+
+.dash-right {
+    padding: 17px 11px;
+
+    background: #fff;
+    border-left: 1px solid #edf0f5;
+}
+
+.right-card {
+    padding: 12px;
+
+    border: 1px solid #e9ebf0;
+    border-radius: 9px;
+
+    margin-bottom: 15px;
+    background: white;
+}
+
+.right-card > h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+
+/* CURRENT COURSE */
+
+.current-course-box {
+    background: #f2f4ff;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.current-course-box > span {
+    color: #7545a6;
+    font-size: 8px;
+    font-weight: 800;
+}
+
+.current-course-box h4 {
+    font-size: 11px;
+    margin: 8px 0 14px;
+}
+
+.current-progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+}
+
+.current-progress {
+    height: 5px;
+    background: #dce3f7;
+    border-radius: 10px;
+    margin: 7px 0;
+    overflow: hidden;
+}
+
+.current-progress span {
+    display: block;
+    height: 100%;
+    width: 65%;
+    background: #3157c8;
+    border-radius: 10px;
+}
+
+.current-course-box > small {
+    color: #777e93;
+    font-size: 8px;
+}
+
+.current-course-box > a {
+    display: block;
+
+    background: #3157c8;
+    color: white;
+
+    text-align: center;
+    padding: 8px 5px;
+
+    border-radius: 5px;
+    font-size: 9px;
+
+    margin-top: 10px;
+}
+
+.next-heading {
+    margin-top: 18px;
+}
+
+.next-lesson {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.next-play {
+    display: grid;
+    place-items: center;
+
+    width: 28px;
+    height: 28px;
+
+    flex-shrink: 0;
+
+    color: #3157c8;
+    background: #edf2ff;
+
+    border-radius: 6px;
+    font-size: 9px;
+}
+
+.next-lesson strong,
+.next-lesson small {
+    display: block;
+}
+
+.next-lesson strong {
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+.next-lesson small {
+    font-size: 8px;
+    color: #8a8e9c;
+    margin-top: 3px;
+}
+
+
+/* =========================================
+   9. RECOMMENDED COURSES
+========================================= */
+
+.recommended h3 {
+    margin-bottom: 13px;
+}
+
+.recommend-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 9px 7px;
+    margin-bottom: 8px;
+
+    background: #f6f3ff;
+    border-radius: 7px;
+}
+
+.recommend-icon {
+    width: 30px;
+    height: 30px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.figma {
+    color: #d45caa;
+    background: #fce5f3;
+}
+
+.webflow {
+    color: #3157c8;
+    background: #e6eeff;
+}
+
+.design {
+    color: #7545a6;
+    background: #efe5ff;
+}
+
+.recommend-item strong,
+.recommend-item small {
+    display: block;
+}
+
+.recommend-item strong {
+    font-size: 9px;
+}
+
+.recommend-item small {
+    font-size: 8px;
+    color: #888d9c;
+    margin-top: 3px;
+}
+
+
+/* =========================================
+   10. TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .dash-layout {
+        grid-template-columns: 145px minmax(0, 1fr);
+    }
+
+    .dash-right {
+        display: none;
+    }
+
+    .dash-sidebar {
+        padding: 16px 9px;
+    }
+
+    .learning-dashboard {
+        margin-bottom: -100px;
+    }
+
+}
+
+
+/* =========================================
+   11. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 650px) {
+
+    .learning-dashboard {
+        margin-top: 30px;
+        margin-bottom: -70px;
+        border-radius: 10px;
+    }
+
+    .dash-header {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .dash-logo {
+        font-size: 15px;
+    }
+
+    .dash-logo-icon {
+        width: 25px;
+        height: 25px;
+        font-size: 16px;
+    }
+
+    .dash-search {
+        display: none;
+    }
+
+    .dash-user {
+        margin-left: auto;
+    }
+
+    .dash-layout {
+        display: block;
+    }
+
+    .dash-sidebar {
+        display: none;
+    }
+
+    .dash-main {
+        padding: 15px 11px;
+    }
+
+    .dash-welcome h3 {
+        font-size: 14px;
+    }
+
+    .dash-welcome p {
+        font-size: 9px;
+    }
+
+    .new-course-btn {
+        font-size: 9px;
+        padding: 8px;
+    }
+
+    .dash-stat-grid {
+        gap: 7px;
+    }
+
+    .dash-stat-card {
+        padding: 9px 7px;
+    }
+
+    .stat-top > span {
+        font-size: 8px;
+    }
+
+    .dash-stat-card h2 {
+        font-size: 17px;
+    }
+
+    .stat-icon {
+        width: 22px;
+        height: 22px;
+        font-size: 13px;
+    }
+
+    .learning-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .learning-card:last-child {
+        display: none;
+    }
+
+    .learning-thumbnail {
+        height: 100px;
+    }
+
+    .chart-card {
+        padding: 12px 8px;
+    }
+
+    .chart-graph svg {
+        height: 140px;
+    }
+
+    .chart-y-labels {
+        height: 140px;
+    }
+
+}
+
+
+/* =========================================
+   12. SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .dash-stat-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-card:last-child {
+        display: block;
+    }
+
+    .learning-thumbnail {
+        height: 135px;
+    }
+
+    .dash-welcome {
+        align-items: flex-start;
+    }
+
+}
+body {
+    background-color: lightblue !important;
+}
+

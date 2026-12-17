@@ -1,0 +1,972 @@
+
+/* =========================================
+   SKILLSYNC AI – COMPLETE LEARNING DASHBOARD
+========================================= */
+
+.learning-dashboard {
+    position: relative;
+    z-index: 3;
+
+    width: 100%;
+    max-width: 1250px;
+
+    margin: 45px auto -125px;
+
+    background: #f7f8fa;
+    border: 1px solid #e9ebf1;
+    border-radius: 17px;
+
+    overflow: hidden;
+
+    box-shadow: 0 20px 55px rgba(30, 40, 80, 0.13);
+
+    text-align: left;
+}
+
+
+/* =========================================
+   1. DASHBOARD HEADER
+========================================= */
+
+.dash-header {
+    min-height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 12px 22px;
+
+    background: white;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.dash-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+
+    white-space: nowrap;
+    color: #171b38;
+}
+
+.dash-logo-icon {
+    display: grid;
+    place-items: center;
+
+    width: 29px;
+    height: 29px;
+
+    color: white;
+    background: #3157c8;
+
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+.dash-search {
+    display: flex;
+    align-items: center;
+
+    flex: 1;
+    max-width: 580px;
+
+    border: 1px solid #e2e5ec;
+    border-radius: 8px;
+
+    background: #fff;
+    padding: 4px 7px;
+
+    gap: 8px;
+}
+
+.dash-search > span {
+    font-size: 21px;
+    color: #8990a0;
+}
+
+.dash-search input {
+    flex: 1;
+    min-width: 0;
+
+    border: none;
+    outline: none;
+
+    padding: 8px 3px;
+
+    font-size: 11px;
+    color: #333;
+}
+
+.dash-search input::placeholder {
+    color: #a2a5af;
+}
+
+.dash-search button {
+    background: #f0f2f7;
+    border: none;
+
+    padding: 8px 17px;
+    border-radius: 5px;
+
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.dash-user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.notification {
+    display: grid;
+    place-items: center;
+
+    height: 30px;
+    width: 30px;
+
+    background: #edf2ff;
+    color: #3157c8;
+
+    border-radius: 50%;
+}
+
+.user-avatar {
+    display: grid;
+    place-items: center;
+
+    height: 37px;
+    width: 37px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(135deg, #3157c8, #8753ad);
+    color: white;
+
+    font-size: 15px;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   2. DASHBOARD THREE-COLUMN LAYOUT
+========================================= */
+
+.dash-layout {
+    display: grid;
+
+    grid-template-columns:
+        180px
+        minmax(0, 1fr)
+        205px;
+
+    background: #fff;
+
+    min-height: 560px;
+}
+
+
+/* =========================================
+   3. LEFT SIDEBAR
+========================================= */
+
+.dash-sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 20px 12px;
+
+    background: #fff;
+    border-right: 1px solid #edf0f5;
+}
+
+.side-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.side-link {
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    padding: 10px 9px;
+
+    border-radius: 7px;
+
+    color: #50576b;
+    font-size: 11px;
+    font-weight: 500;
+
+    transition: 0.25s;
+}
+
+.side-link > span {
+    width: 17px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.side-link:hover,
+.side-link.selected {
+    background: #edf1ff;
+    color: #3157c8;
+}
+
+.side-heading {
+    font-size: 9px;
+    letter-spacing: 1px;
+
+    color: #9a9dac;
+
+    margin: 18px 8px 9px;
+}
+
+.upgrade-box {
+    background: #f0f2ff;
+    border-radius: 9px;
+
+    padding: 12px 10px;
+
+    margin-top: 22px;
+}
+
+.upgrade-box strong {
+    display: block;
+    font-size: 11px;
+}
+
+.upgrade-box p {
+    color: #737a91;
+    font-size: 9px;
+    margin: 5px 0 10px;
+}
+
+.upgrade-box a {
+    display: block;
+
+    text-align: center;
+
+    background: #3157c8;
+    color: white;
+
+    border-radius: 5px;
+    padding: 7px 5px;
+
+    font-size: 9px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   4. MAIN DASHBOARD
+========================================= */
+
+.dash-main {
+    min-width: 0;
+    padding: 19px 17px;
+    background: #fff;
+}
+
+.dash-welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.dash-welcome h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.dash-welcome p {
+    font-size: 10px;
+    color: #858a9a;
+}
+
+.new-course-btn {
+    background: #3157c8;
+    color: white;
+
+    border-radius: 6px;
+    padding: 9px 12px;
+
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   5. STATISTICS CARDS
+========================================= */
+
+.dash-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.dash-stat-card {
+    min-width: 0;
+
+    padding: 12px 11px;
+
+    border: 1px solid #e9ebf0;
+    border-radius: 8px;
+
+    background: white;
+    transition: 0.25s;
+}
+
+.dash-stat-card:hover {
+    border-color: #c8d4ff;
+    box-shadow: 0 5px 15px rgba(40,70,140,.06);
+}
+
+.stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.stat-top > span {
+    color: #60677a;
+    font-size: 9px;
+}
+
+.stat-icon {
+    width: 27px;
+    height: 27px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+    font-size: 17px;
+}
+
+.clock {
+    background: #eaf0ff;
+    color: #3157c8;
+}
+
+.completed {
+    background: #e6f7ed;
+    color: #269d67;
+}
+
+.points {
+    background: #fff2e5;
+    color: #d98b3b;
+}
+
+.dash-stat-card h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 21px;
+    margin-top: 4px;
+}
+
+.positive {
+    font-size: 9px;
+    color: #209c66;
+    margin-top: 4px;
+}
+
+.positive span {
+    color: #717789;
+}
+
+
+/* =========================================
+   6. CONTINUE LEARNING CARDS
+========================================= */
+
+.continue-section {
+    margin-top: 24px;
+}
+
+.dash-section-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.dash-section-title h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 13px;
+}
+
+.dash-section-title a {
+    color: #3157c8;
+    font-size: 10px;
+}
+
+.learning-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.learning-card {
+    min-width: 0;
+
+    border: 1px solid #e8eaf0;
+    border-radius: 8px;
+
+    overflow: hidden;
+    background: white;
+
+    transition: 0.3s;
+}
+
+.learning-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 20px rgba(30,40,80,.10);
+}
+
+.learning-thumbnail {
+    position: relative;
+    height: 115px;
+    overflow: hidden;
+    background: #e8eaff;
+}
+
+.learning-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    display: grid;
+    place-items: center;
+
+    width: 34px;
+    height: 34px;
+
+    background: rgba(255,255,255,.92);
+    color: #3157c8;
+
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+.video-time {
+    position: absolute;
+    bottom: 7px;
+    right: 7px;
+
+    background: rgba(15,20,40,.75);
+    color: white;
+
+    font-size: 9px;
+    padding: 3px 5px;
+    border-radius: 3px;
+}
+
+.learning-info {
+    padding: 10px;
+}
+
+.learning-info small {
+    font-size: 8px;
+    color: #8b8e9c;
+}
+
+.learning-info h4 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 10px;
+    line-height: 1.4;
+
+    min-height: 29px;
+    margin-top: 4px;
+}
+
+.video-progress {
+    height: 4px;
+    background: #e9edf7;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.video-progress span {
+    display: block;
+    height: 100%;
+    background: #3157c8;
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   7. LEARNING PROGRESS CHART
+========================================= */
+
+.chart-card {
+    margin-top: 20px;
+
+    padding: 15px 12px;
+
+    border: 1px solid #e8eaf0;
+    border-radius: 9px;
+
+    background: white;
+}
+
+.chart-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.chart-heading h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 12px;
+}
+
+.chart-heading select {
+    padding: 6px 9px;
+
+    border: 1px solid #e0e2e9;
+    border-radius: 6px;
+
+    background: white;
+    font-size: 9px;
+    color: #52576b;
+}
+
+.chart-container {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 5px;
+}
+
+.chart-y-labels {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    height: 175px;
+
+    color: #9195a3;
+    font-size: 8px;
+}
+
+.chart-graph {
+    min-width: 0;
+}
+
+.chart-graph svg {
+    width: 100%;
+    height: 175px;
+    overflow: visible;
+}
+
+.chart-grid-lines line {
+    stroke: #e9ebf1;
+    stroke-width: 1;
+    stroke-dasharray: 3 4;
+}
+
+.chart-points circle {
+    fill: #3157c8;
+    stroke: white;
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+}
+
+.chart-x-labels {
+    display: flex;
+    justify-content: space-between;
+
+    color: #9094a1;
+    font-size: 9px;
+    margin-top: 7px;
+}
+
+
+/* =========================================
+   8. RIGHT SIDEBAR
+========================================= */
+
+.dash-right {
+    padding: 17px 11px;
+
+    background: #fff;
+    border-left: 1px solid #edf0f5;
+}
+
+.right-card {
+    padding: 12px;
+
+    border: 1px solid #e9ebf0;
+    border-radius: 9px;
+
+    margin-bottom: 15px;
+    background: white;
+}
+
+.right-card > h3 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+
+/* CURRENT COURSE */
+
+.current-course-box {
+    background: #f2f4ff;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.current-course-box > span {
+    color: #7545a6;
+    font-size: 8px;
+    font-weight: 800;
+}
+
+.current-course-box h4 {
+    font-size: 11px;
+    margin: 8px 0 14px;
+}
+
+.current-progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+}
+
+.current-progress {
+    height: 5px;
+    background: #dce3f7;
+    border-radius: 10px;
+    margin: 7px 0;
+    overflow: hidden;
+}
+
+.current-progress span {
+    display: block;
+    height: 100%;
+    width: 65%;
+    background: #3157c8;
+    border-radius: 10px;
+}
+
+.current-course-box > small {
+    color: #777e93;
+    font-size: 8px;
+}
+
+.current-course-box > a {
+    display: block;
+
+    background: #3157c8;
+    color: white;
+
+    text-align: center;
+    padding: 8px 5px;
+
+    border-radius: 5px;
+    font-size: 9px;
+
+    margin-top: 10px;
+}
+
+.next-heading {
+    margin-top: 18px;
+}
+
+.next-lesson {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.next-play {
+    display: grid;
+    place-items: center;
+
+    width: 28px;
+    height: 28px;
+
+    flex-shrink: 0;
+
+    color: #3157c8;
+    background: #edf2ff;
+
+    border-radius: 6px;
+    font-size: 9px;
+}
+
+.next-lesson strong,
+.next-lesson small {
+    display: block;
+}
+
+.next-lesson strong {
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+.next-lesson small {
+    font-size: 8px;
+    color: #8a8e9c;
+    margin-top: 3px;
+}
+
+
+/* =========================================
+   9. RECOMMENDED COURSES
+========================================= */
+
+.recommended h3 {
+    margin-bottom: 13px;
+}
+
+.recommend-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 9px 7px;
+    margin-bottom: 8px;
+
+    background: #f6f3ff;
+    border-radius: 7px;
+}
+
+.recommend-icon {
+    width: 30px;
+    height: 30px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.figma {
+    color: #d45caa;
+    background: #fce5f3;
+}
+
+.webflow {
+    color: #3157c8;
+    background: #e6eeff;
+}
+
+.design {
+    color: #7545a6;
+    background: #efe5ff;
+}
+
+.recommend-item strong,
+.recommend-item small {
+    display: block;
+}
+
+.recommend-item strong {
+    font-size: 9px;
+}
+
+.recommend-item small {
+    font-size: 8px;
+    color: #888d9c;
+    margin-top: 3px;
+}
+
+
+/* =========================================
+   10. TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .dash-layout {
+        grid-template-columns: 145px minmax(0, 1fr);
+    }
+
+    .dash-right {
+        display: none;
+    }
+
+    .dash-sidebar {
+        padding: 16px 9px;
+    }
+
+    .learning-dashboard {
+        margin-bottom: -100px;
+    }
+
+}
+
+
+/* =========================================
+   11. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 650px) {
+
+    .learning-dashboard {
+        margin-top: 30px;
+        margin-bottom: -70px;
+        border-radius: 10px;
+    }
+
+    .dash-header {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .dash-logo {
+        font-size: 15px;
+    }
+
+    .dash-logo-icon {
+        width: 25px;
+        height: 25px;
+        font-size: 16px;
+    }
+
+    .dash-search {
+        display: none;
+    }
+
+    .dash-user {
+        margin-left: auto;
+    }
+
+    .dash-layout {
+        display: block;
+    }
+
+    .dash-sidebar {
+        display: none;
+    }
+
+    .dash-main {
+        padding: 15px 11px;
+    }
+
+    .dash-welcome h3 {
+        font-size: 14px;
+    }
+
+    .dash-welcome p {
+        font-size: 9px;
+    }
+
+    .new-course-btn {
+        font-size: 9px;
+        padding: 8px;
+    }
+
+    .dash-stat-grid {
+        gap: 7px;
+    }
+
+    .dash-stat-card {
+        padding: 9px 7px;
+    }
+
+    .stat-top > span {
+        font-size: 8px;
+    }
+
+    .dash-stat-card h2 {
+        font-size: 17px;
+    }
+
+    .stat-icon {
+        width: 22px;
+        height: 22px;
+        font-size: 13px;
+    }
+
+    .learning-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .learning-card:last-child {
+        display: none;
+    }
+
+    .learning-thumbnail {
+        height: 100px;
+    }
+
+    .chart-card {
+        padding: 12px 8px;
+    }
+
+    .chart-graph svg {
+        height: 140px;
+    }
+
+    .chart-y-labels {
+        height: 140px;
+    }
+
+}
+
+
+/* =========================================
+   12. SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .dash-stat-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-card:last-child {
+        display: block;
+    }
+
+    .learning-thumbnail {
+        height: 135px;
+    }
+
+    .dash-welcome {
+        align-items: flex-start;
+    }
+
+}
+body {
+    background-color: lightblue !important;
+}
